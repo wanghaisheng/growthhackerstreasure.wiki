@@ -1,0 +1,1 @@
+[Seth Godin](https://seths.blog/)
